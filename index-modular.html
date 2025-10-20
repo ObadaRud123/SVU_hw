@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motion Master - تعلم أساسيات التحريك</title>
+    <meta name="description" content="موقع تعليمي متخصص في تعليم أساسيات التحريك ثنائي وثلاثي الأبعاد بطريقة تفاعلية">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="assets/WEBSITE_LOGO.webp">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/WEBSITE_LOGO.webp" alt="Motion Master Logo" class="logo-img">
+                <span class="logo-text">Motion Master</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#basics" class="nav-link">أساسيات التحريك</a></li>
+                <li><a href="#comparison" class="nav-link">2D vs 3D</a></li>
+                <li><a href="#principles" class="nav-link">مبادئ الحركة</a></li>
+                <li><a href="#tools" class="nav-link">أدوات التحريك</a></li>
+                <li><a href="#about" class="nav-link">حول المشروع</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="banner-content">
+            <div class="banner-text">
+                <h3>🎉 مرحباً بك في Motion Master!</h3>
+                <p>ابدأ رحلتك في عالم التحريك السحري</p>
+            </div>
+            <div class="banner-close" onclick="closeTopBanner()">×</div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-main">Motion Master</span>
+                    <span class="title-sub">تعلم فن التحريك</span>
+                </h1>
+                <p class="hero-description">
+                    مرحباً بك في عالم Motion Master، المنصة التعليمية الرائدة لتعلم فن الرسوم المتحركة!
+                    اكتشف أسرار التحريك من خلال دروس تفاعلية شاملة تجمع بين الشرح النظري العميق والعروض الحركية العملية.
+                    سواء كنت مبتدئاً تريد تعلم الأساسيات أو محترفاً تسعى لتطوير مهاراتك، ستجد هنا كل ما تحتاجه لإتقان فن
+                    التحريك ثنائي وثلاثي الأبعاد.
+                    من خلال أمثلة بصرية حية وتقنيات متقدمة، سنأخذك في رحلة تعليمية ممتعة تغير نظرتك للحركة والتحريك إلى
+                    الأبد.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#basics" class="btn btn-primary">ابدأ التعلم</a>
+                    <a href="#about" class="btn btn-secondary">اعرف المزيد</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="assets/MAIN_BANNER.webp" alt="Motion Master Banner" class="hero-banner-img">
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="bg-shape shape-1"></div>
+            <div class="bg-shape shape-2"></div>
+            <div class="bg-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Include all sections -->
+    <div id="sections-container">
+        <!-- Sections will be loaded here by JavaScript -->
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/WEBSITE_LOGO.webp" alt="Motion Master Logo" class="footer-logo-img">
+                    <span>Motion Master</span>
+                </div>
+                <p class="footer-text">© 2024 Motion Master. جميع الحقوق محفوظة.</p>
+                <div class="footer-links">
+                    <a href="#home">الرئيسية</a>
+                    <a href="#basics">أساسيات التحريك</a>
+                    <a href="#comparison">2D vs 3D</a>
+                    <a href="#principles">مبادئ الحركة</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script src="components-loader.js"></script>
+</body>
+
+</html>

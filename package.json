@@ -1,0 +1,36 @@
+{
+    "name": "motion-master",
+    "version": "1.0.0",
+    "description": "موقع تعليمي تفاعلي لتعلم أساسيات الرسوم المتحركة ثنائية وثلاثية الأبعاد",
+    "main": "index.html",
+    "scripts": {
+        "start": "npx serve .",
+        "dev": "npx live-server .",
+        "build": "echo 'Static website - no build process needed'",
+        "preview": "npx serve . -p 3000"
+    },
+    "keywords": [
+        "animation",
+        "education",
+        "2d",
+        "3d",
+        "motion",
+        "arabic",
+        "interactive",
+        "learning"
+    ],
+    "author": "Motion Master Team",
+    "license": "MIT",
+    "devDependencies": {
+        "live-server": "^1.2.2",
+        "serve": "^14.2.1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/motionmaster/website.git"
+    },
+    "homepage": "https://motionmaster.com",
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}
